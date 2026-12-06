@@ -509,7 +509,47 @@ body{
   }
 
 }
+/* PROJECT IMAGE */
 
+.project-image-box{
+  width:100%;
+  aspect-ratio:16 / 9;
+  overflow:hidden;
+  background:#071d35;
+}
+
+.project-img{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:contain;
+  object-position:center;
+  transition:0.4s ease;
+}
+
+.project-card:hover .project-img{
+  transform:scale(1.02);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:600px){
+
+  .project-grid{
+    grid-template-columns:1fr;
+    gap:25px;
+  }
+
+  .project-image-box{
+    aspect-ratio:16 / 9;
+    height:auto;
+  }
+
+  .project-img{
+    object-fit:contain;
+  }
+
+}
 
 /* CONTACT */
 
